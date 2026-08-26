@@ -1,0 +1,14 @@
+C:\Users\sathy\OneDrive\Desktop\C# ASSIGNMENT\ASSIGNMENT\bin\Debug\net10.0\ASSIGNMENT.exe
+C:\Users\sathy\OneDrive\Desktop\C# ASSIGNMENT\ASSIGNMENT\bin\Debug\net10.0\ASSIGNMENT.deps.json
+C:\Users\sathy\OneDrive\Desktop\C# ASSIGNMENT\ASSIGNMENT\bin\Debug\net10.0\ASSIGNMENT.runtimeconfig.json
+C:\Users\sathy\OneDrive\Desktop\C# ASSIGNMENT\ASSIGNMENT\bin\Debug\net10.0\ASSIGNMENT.dll
+C:\Users\sathy\OneDrive\Desktop\C# ASSIGNMENT\ASSIGNMENT\bin\Debug\net10.0\ASSIGNMENT.pdb
+C:\Users\sathy\OneDrive\Desktop\C# ASSIGNMENT\ASSIGNMENT\obj\Debug\net10.0\ASSIGNMENT.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sathy\OneDrive\Desktop\C# ASSIGNMENT\ASSIGNMENT\obj\Debug\net10.0\ASSIGNMENT.AssemblyInfoInputs.cache
+C:\Users\sathy\OneDrive\Desktop\C# ASSIGNMENT\ASSIGNMENT\obj\Debug\net10.0\ASSIGNMENT.AssemblyInfo.cs
+C:\Users\sathy\OneDrive\Desktop\C# ASSIGNMENT\ASSIGNMENT\obj\Debug\net10.0\ASSIGNMENT.csproj.CoreCompileInputs.cache
+C:\Users\sathy\OneDrive\Desktop\C# ASSIGNMENT\ASSIGNMENT\obj\Debug\net10.0\ASSIGNMENT.dll
+C:\Users\sathy\OneDrive\Desktop\C# ASSIGNMENT\ASSIGNMENT\obj\Debug\net10.0\refint\ASSIGNMENT.dll
+C:\Users\sathy\OneDrive\Desktop\C# ASSIGNMENT\ASSIGNMENT\obj\Debug\net10.0\ASSIGNMENT.pdb
+C:\Users\sathy\OneDrive\Desktop\C# ASSIGNMENT\ASSIGNMENT\obj\Debug\net10.0\ASSIGNMENT.genruntimeconfig.cache
+C:\Users\sathy\OneDrive\Desktop\C# ASSIGNMENT\ASSIGNMENT\obj\Debug\net10.0\ref\ASSIGNMENT.dll
